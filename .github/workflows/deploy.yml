@@ -33,7 +33,7 @@ jobs:
 
       - name: Upload assets
         run: |
-          aws s3 sync dist/ "s3://${S3_BUCKET}/" \
+          aws s3 cp dist/ "s3://${S3_BUCKET}/" --recursive \
             --exclude "index.html" \
             --cache-control "public, max-age=300"
 
