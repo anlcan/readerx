@@ -2,6 +2,8 @@
 
 > Read enough of the paper to convincingly pretend you read the paper.
 
+**Live:** https://readerx.anilcanbaykal.com
+
 ![ReaderX screenshot](screenshot.png)
 
 A three-pane PDF reader with a bionic-reading text pane and an RSVP speed-reader.

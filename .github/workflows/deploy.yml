@@ -44,4 +44,4 @@ jobs:
             --cache-control "no-cache"
 
       - name: Site URL
-        run: echo "http://${S3_BUCKET}.s3-website.${AWS_REGION}.amazonaws.com" >> "$GITHUB_STEP_SUMMARY"
+        run: echo "https://readerx.anilcanbaykal.com" >> "$GITHUB_STEP_SUMMARY"
